@@ -7,7 +7,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/kode4food/lru"
+	"github.com/argyll-systems/lru"
 )
 
 func TestCacheMiss(t *testing.T) {

@@ -1,4 +1,4 @@
-module github.com/kode4food/lru
+module github.com/argyll-systems/lru
 
 go 1.27.0
 

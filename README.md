@@ -1,6 +1,6 @@
 # lru
 
-![Build Status](https://github.com/kode4food/lru/actions/workflows/build.yml/badge.svg) [![Code Coverage](https://qlty.sh/gh/kode4food/projects/lru/coverage.svg)](https://qlty.sh/gh/kode4food/projects/lru) [![Maintainability](https://qlty.sh/gh/kode4food/projects/lru/maintainability.svg)](https://qlty.sh/gh/kode4food/projects/lru) [![GitHub](https://img.shields.io/github/license/kode4food/lru)](https://github.com/kode4food/lru/blob/main/LICENSE)
+![Build Status](https://github.com/argyll-systems/lru/actions/workflows/build.yml/badge.svg) [![Code Coverage](https://qlty.sh/gh/argyll-systems/projects/lru/coverage.svg)](https://qlty.sh/gh/argyll-systems/projects/lru) [![Maintainability](https://qlty.sh/gh/argyll-systems/projects/lru/maintainability.svg)](https://qlty.sh/gh/argyll-systems/projects/lru) [![GitHub](https://img.shields.io/github/license/argyll-systems/lru)](https://github.com/argyll-systems/lru/blob/main/LICENSE)
 
 A thread-safe LRU (Least Recently Used) cache implementation for Go with generic value support.
 
@@ -15,13 +15,13 @@ A thread-safe LRU (Least Recently Used) cache implementation for Go with generic
 ## Installation
 
 ```bash
-go get github.com/kode4food/lru
+go get github.com/argyll-systems/lru
 ```
 
 ## Usage
 
 ```go
-import "github.com/kode4food/lru"
+import "github.com/argyll-systems/lru"
 
 // Create a cache with max size of 100 entries
 cache := lru.NewCache[string](100)
